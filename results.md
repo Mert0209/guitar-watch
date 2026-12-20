@@ -1,6 +1,6 @@
 # Gitarren-Watch – Ergebnisse
 
-Letzter Lauf: 2026-12-20 09:50 UTC
+Letzter Lauf: 2026-12-20 15:29 UTC
 
 ## 2020 Gibson Custom Shop Tony Iommi 1964 SG Special Monkey Guitar Black Sabbath - SIGNED
 - Quelle: Reverb
@@ -60,21 +60,21 @@ Letzter Lauf: 2026-12-20 09:50 UTC
 - Quelle: The Music Zoo
 - Preis: ≈ 18.399 € (Original: 19.999 USD)
 - Hinweis: nicht verfügbar
-- Link: https://www.themusiczoo.com/products/gibson-custom-shop-tony-iommi-monkey-1964-sg-special-replica-aged-and-signed?_pos=3&_psq=iommi+monkey&_psid=3309f9d2d&_ss=e
+- Link: https://www.themusiczoo.com/products/gibson-custom-shop-tony-iommi-monkey-1964-sg-special-replica-aged-and-signed?_pos=3&_psq=iommi+monkey&_psid=4b5acfe81&_ss=e
 
 ## 🆕 Gibson Custom Shop Tony Iommi Monkey 1964 SG Special Replica Left-Handed Aged and Signed  Used
 - Quelle: The Music Zoo
 - Preis: ≈ 12.419 € (Original: 13.499 USD)
 - Hinweis: nicht verfügbar
-- Link: https://www.themusiczoo.com/products/gibson-custom-shop-tony-iommi-monkey-1964-sg-special-replica-left-handed-aged-and-signed?_pos=4&_psq=iommi+monkey&_psid=3309f9d2d&_ss=e
+- Link: https://www.themusiczoo.com/products/gibson-custom-shop-tony-iommi-monkey-1964-sg-special-replica-left-handed-aged-and-signed?_pos=4&_psq=iommi+monkey&_psid=4b5acfe81&_ss=e
 
-## 🆕 Gibson Tony Iommi "Monkey" 1964 SG Special Replica Left Handed Electric Guitar - Aged Cherry
+## Gibson Tony Iommi "Monkey" 1964 SG Special Replica Left Handed Electric Guitar - Aged Cherry
 - Quelle: Walt Grace Vintage
 - Preis: ≈ 18.399 € (Original: 19.999 USD)
 - Hinweis: nicht verfügbar
 - Link: https://waltgracevintage.com/products/gibson-tony-iommy-monkey-1964-sg-special-replica-left-handed?_pos=1&_psq=iommi+monkey&_psid=1e0b14a84&_ss=e
 
-## 🆕 Gibson Tony Iommi "Monkey" 1964 SG Special Replica Right Handed Electric Guitar - Aged Cherry
+## Gibson Tony Iommi "Monkey" 1964 SG Special Replica Right Handed Electric Guitar - Aged Cherry
 - Quelle: Walt Grace Vintage
 - Preis: ≈ 18.399 € (Original: 19.999 USD)
 - Hinweis: nicht verfügbar
@@ -84,13 +84,13 @@ Letzter Lauf: 2026-12-20 09:50 UTC
 - Quelle: Chicago Music Exchange
 - Preis: ≈ 14.306 € (Original: 15.550 USD)
 - Hinweis: nicht verfügbar
-- Link: https://www.chicagomusicexchange.com/products/gibson-sg-tony-iommi-signature-monkey-cherry-2019-1618721?_pos=5&_psq=iommi+monkey&_psid=0fa4f02c2&_ss=e
+- Link: https://www.chicagomusicexchange.com/products/gibson-sg-tony-iommi-signature-monkey-cherry-2019-1618721?_pos=5&_psq=iommi+monkey&_psid=35e59f21c&_ss=e
 
 ## 🆕 Gibson SG Tony Iommi Signature "Monkey" RIGHTY Cherry 2020
 - Quelle: Chicago Music Exchange
 - Preis: ≈ 15.639 € (Original: 16.999 USD)
 - Hinweis: nicht verfügbar
-- Link: https://www.chicagomusicexchange.com/products/gibson-sg-tony-iommi-signature-monkey-righty-cherry-1618719?_pos=6&_psq=iommi+monkey&_psid=0fa4f02c2&_ss=e
+- Link: https://www.chicagomusicexchange.com/products/gibson-sg-tony-iommi-signature-monkey-righty-cherry-1618719?_pos=6&_psq=iommi+monkey&_psid=35e59f21c&_ss=e
 
 ## Thomann – Suche „Iommi Monkey“
 - Quelle: Thomann
